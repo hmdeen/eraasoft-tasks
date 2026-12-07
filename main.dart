@@ -26,13 +26,15 @@ void main() {
   // Task 3: Student Grade
   int mark = 85;
 
-  if (mark >= 90 && mark <= 100) {
+  if (mark >= 100 && mark <= 0) {
+    print("invaild mark");
+  } else if (mark >= 90) {
     print("Excellent");
-  } else if (mark >= 80 && mark <= 89) {
+  } else if (mark >= 80) {
     print("Very Good");
-  } else if (mark >= 70 && mark <= 79) {
+  } else if (mark >= 70) {
     print("Good");
-  } else if (mark >= 50 && mark <= 69) {
+  } else if (mark >= 50) {
     print("Pass");
   } else {
     print("Fail");
@@ -56,7 +58,11 @@ void main() {
       print(num1 * num2);
       break;
     case "/":
-      print(num1 / num2);
+      if (num2 == 0) {
+        print('Cannot divide by zero');
+      } else {
+        print(num1 / num2);
+      }
       break;
     default:
       print("Invalid operator");
