@@ -1,0 +1,8 @@
+# History files
+.history/
+
+# Dart
+.dart_tool/
+.packages
+build/
+*.iml
